@@ -1,18 +1,58 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SolanaIntel</title>
-  <meta name="description" content="SolanaIntel is the professional project archive of Patrick Terranova, focused on Solana infrastructure, searcher research, liquidation systems, and protocol analysis.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SolanaIntel — Solana infrastructure and searcher research</title>
+<meta name="description" content="Solana infrastructure, searcher research, and protocol analysis, written from a long-running Rust searcher engine against Solana mainnet.">
+<link rel="stylesheet" href="/style.css">
 </head>
 <body>
-  <main>
-    <h1>SolanaIntel</h1>
-    <p>Professional archive of Solana infrastructure, searcher research, liquidation systems, and protocol analysis.</p>
+<div class="wrap">
 
-    <h2>Purpose</h2>
-    <p>SolanaIntel exists to convert invisible technical work into visible proof.</p>
-  </main>
+<header class="site">
+  <a class="brand" href="/">solanaintel<span class="cursor">_</span></a>
+  <nav class="site">
+    <a href="/#writing">writing</a>
+    <a href="/#about">about</a>
+    <a href="https://github.com/xmpx112">github</a>
+  </nav>
+</header>
+
+<p class="lede">Solana infrastructure, searcher research, and protocol analysis —
+written from the operation of a long-running Rust searcher engine against Solana mainnet. Everything
+published here is backed by code that runs, or by measurements that were
+actually taken.</p>
+
+<h2 id="writing">Writing</h2>
+
+<ul class="index">
+  <li>
+    <span class="tags"><span class="t">2026-08-23</span><span class="t">rust</span><span class="t">release</span></span>
+    <a class="title" href="https://github.com/xmpx112/geyser-stream-kit">geyser-stream-kit — supervised Yellowstone gRPC ingestion</a>
+    <p class="summary">Open-source crate: bounded backpressure with drop accounting,
+    slot-lag health signaling, disconnect-as-signal reconnect. Extracted from the
+    engine's ingest layer. A design writeup will accompany it here.</p>
+  </li>
+</ul>
+
+<h2 id="about">About</h2>
+
+<p>I'm Patrick — a Linux infrastructure engineer and Rust developer based in
+Germany, with roughly a decade of production experience across Linux
+operations, networking, CI/CD, and monitoring stacks. I build and operate a
+Solana searcher engine (DEX arbitrage and lending-protocol liquidation
+research) as a solo project, validated against finalized mainnet state.</p>
+
+<p>This site exists because most of that work is invisible by nature. The
+parts that can be shared responsibly — ingest infrastructure, observability
+patterns, protocol analysis, reproducible bug reports — are published here and
+on <a href="https://github.com/xmpx112">GitHub</a>.</p>
+
+<footer class="site">
+  © 2026 Patrick · <a href="https://github.com/xmpx112">github.com/xmpx112</a>
+</footer>
+
+</div>
 </body>
 </html>
